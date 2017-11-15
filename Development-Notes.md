@@ -41,5 +41,5 @@ No dots are required after the first line of a commit message, and of course, no
 
 ## Code style
 
-As any self-respecting developer can adhere to, you code should always be clean, well tested and well documented.
+As any self-respecting developer can adhere to, your code should always be clean, well tested and well documented.
 In this project, we use linting tools that check code style and are available as pre-commit hooks.
