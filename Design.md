@@ -39,5 +39,5 @@ Easier development because of [static typing](https://www.npmjs.com/package/type
 
 ## Components.js
 
-[Modular component injection](https://www.npmjs.com/package/lsd-components),
+[Modular component injection](https://www.npmjs.com/package/componentsjs),
 with a semantic config file describing how each component should be wired.
