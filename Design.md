@@ -26,13 +26,6 @@ We use the following naming convenient for (NPM) modules:
 
 # Technology
 
-## Bluebird
-
-Bus events are promise-based, so they happen asynchronously.
-The Bluebird Promise implementation is used to make Promises _cancelable_,
-which is useful when multiple actor tasks were started,
-but only the result of the first one is needed.
-
 ## TypeScript
 
 Easier development because of [static typing](https://www.npmjs.com/package/typescript).
