@@ -30,7 +30,7 @@ In order to improve code and quality, all features and bugfixes must go through 
 
 * Clean code (lint checks)
 * Documented code
-* (Passing) unit tests
+* (Passing) unit tests with a full coverage
 
 ## Commit style
 
